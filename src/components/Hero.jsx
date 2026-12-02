@@ -59,6 +59,8 @@ export default function Hero() {
                   srcSet={heroSrcSet(slide.image)}
                   sizes="100vw"
                   alt={tx(slide.alt)}
+                  width="1920"
+                  height="1080"
                   className={`absolute inset-0 h-full w-full object-cover transition-transform duration-[8000ms] ease-out ${
                     isActive ? 'scale-110' : 'scale-100'
                   }`}

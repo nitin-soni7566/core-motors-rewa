@@ -8,7 +8,13 @@ export default function Seo({ title, description, image = siteConfig.ogImage, no
   const { pathname } = useLocation()
   const { lang, t } = useLang()
   const hi = lang === 'hi'
-  const fullTitle = title ? `${title} | ${siteConfig.name}` : hi ? t('seo.homeTitle') : siteConfig.defaultTitle
+  // Google cuts titles off around 60 characters: add the full brand name if it fits, else the short one, else none
+  const withBrand = (name) => `${title} | ${name}`
+  const fullTitle = title
+    ? [siteConfig.name, siteConfig.shortName].map(withBrand).find((s) => s.length <= 60) ?? title
+    : hi
+      ? t('seo.homeTitle')
+      : siteConfig.defaultTitle
   const desc = description ?? (hi ? t('seo.homeDesc') : siteConfig.description)
 
   // Matches the sitemap exactly (homepage is "https://domain/", with the slash)

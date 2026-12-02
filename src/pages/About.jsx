@@ -53,12 +53,16 @@ export default function About() {
             <img
               src={unsplash('1767339736233-f4b02c41ee4a', 600, 800)}
               alt={t('about.img1')}
+              width="600"
+              height="800"
               loading="lazy"
               className="aspect-[3/4] w-full rounded-3xl object-cover shadow-xl"
             />
             <img
               src={unsplash('1633711507230-f6554ef4d9fa', 600, 800)}
               alt={t('about.img2')}
+              width="600"
+              height="800"
               loading="lazy"
               className="mt-12 aspect-[3/4] w-full rounded-3xl object-cover shadow-xl"
             />

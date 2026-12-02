@@ -14,6 +14,8 @@ export default function CTA({ title, text }) {
         <Reveal className="relative overflow-hidden rounded-3xl bg-charcoal">
           <img
             src={unsplash('1646029642262-022158ff5794', 1600)}
+            width="1600"
+            height="900"
             alt=""
             aria-hidden="true"
             loading="lazy"

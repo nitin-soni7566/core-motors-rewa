@@ -88,6 +88,8 @@ export default function ServiceDetail() {
                 srcSet={srcSet(service.image, [640, 960, 1200])}
                 sizes="(min-width: 1280px) 800px, (min-width: 1024px) 62vw, calc(100vw - 32px)"
                 alt={tx(service.alt)}
+                width="1200"
+                height="675"
                 className="aspect-[16/9] w-full rounded-3xl object-cover shadow-2xl"
               />
             </Reveal>

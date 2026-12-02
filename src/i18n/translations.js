@@ -280,8 +280,8 @@ export const translations = {
 
     // Legal & 404
     'legal.updated': 'Last updated: {date}',
-    'legal.privacyDesc': 'Privacy policy of {name} — how we collect, use and protect your information.',
-    'legal.termsDesc': 'Terms and conditions for services and bookings at {name}.',
+    'legal.privacyDesc': 'Privacy policy of {name}, Rewa: what details we collect when you book a car service or insurance claim, how we use them and how we keep them safe.',
+    'legal.termsDesc': 'Terms and conditions of {name}, Rewa: bookings, estimates, payments, insurance claims, warranty on repairs and vehicle pickup and delivery.',
     '404.seoTitle': 'Page Not Found',
     '404.seoDesc': 'The page you’re looking for doesn’t exist.',
     '404.eyebrow': 'Error 404',
@@ -558,8 +558,8 @@ export const translations = {
     'about.img2': 'सर्विस के बाद सफ़ेद टाटा हैरियर',
 
     'legal.updated': 'अंतिम अपडेट: {date}',
-    'legal.privacyDesc': '{name} की गोपनीयता नीति — हम आपकी जानकारी कैसे लेते, उपयोग करते और सुरक्षित रखते हैं।',
-    'legal.termsDesc': '{name} में सेवाओं और बुकिंग के नियम और शर्तें।',
+    'legal.privacyDesc': '{name}, रीवा की गोपनीयता नीति: कार सर्विस या इंश्योरेंस क्लेम बुक करते समय हम कौन-सी जानकारी लेते हैं, उसका उपयोग कैसे करते हैं और उसे कैसे सुरक्षित रखते हैं।',
+    'legal.termsDesc': '{name}, रीवा के नियम और शर्तें: बुकिंग, एस्टिमेट, भुगतान, इंश्योरेंस क्लेम, रिपेयर पर वारंटी और गाड़ी पिकअप-ड्रॉप।',
     '404.seoTitle': 'पेज नहीं मिला',
     '404.seoDesc': 'आप जो पेज ढूँढ रहे हैं वह मौजूद नहीं है।',
     '404.eyebrow': 'त्रुटि 404',

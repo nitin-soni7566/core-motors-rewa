@@ -1,9 +1,11 @@
 import { useId } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Moon, Sun } from 'lucide-react'
+import { Link, useLocation } from 'react-router-dom'
 import { useTheme } from '../context/ThemeContext.jsx'
 import { useLang } from '../context/LanguageContext.jsx'
 import { useMounted } from '../hooks/useMounted.js'
+import { localizePath, stripLang } from '../i18n/routing.js'
 
 const base =
   'relative flex h-10 shrink-0 items-center justify-center overflow-hidden rounded-full border transition-colors duration-300'
@@ -38,9 +40,11 @@ export function ThemeToggle({ className = '', onDark = true }) {
   )
 }
 
-// Segmented EN | हि switch. Each button's accessible name starts with its visible text (WCAG 2.5.3).
+// Segmented EN | हि switch. Each option is a real link to the same page in the other language, so search
+// engines can crawl the Hindi pages. Each link's accessible name starts with its visible text (WCAG 2.5.3).
 export function LangToggle({ className = '', onDark = true }) {
-  const { lang, setLang, t } = useLang()
+  const { lang, t } = useLang()
+  const { pathname, search, hash } = useLocation()
   const pillId = useId() // unique per instance (navbar + mobile menu render one each)
   return (
     <div
@@ -54,14 +58,15 @@ export function LangToggle({ className = '', onDark = true }) {
       ].map((l) => {
         const active = lang === l.code
         return (
-          <button
+          <Link
             key={l.code}
-            type="button"
+            to={localizePath(stripLang(pathname), l.code) + search + hash}
+            state={{ keepScroll: true }}
             lang={l.code}
-            onClick={() => setLang(l.code)}
-            aria-pressed={active}
+            hrefLang={l.code === 'hi' ? 'hi-IN' : 'en-IN'}
+            aria-current={active ? 'page' : undefined}
             aria-label={`${l.label} – ${l.name}`}
-            className={`relative z-10 h-full min-w-9 rounded-full px-2.5 text-xs font-semibold transition-colors duration-300 ${
+            className={`relative z-10 flex h-full min-w-9 items-center justify-center rounded-full px-2.5 text-xs font-semibold transition-colors duration-300 ${
               active ? 'text-white' : onDark ? 'text-neutral-400 hover:text-white' : 'text-muted hover:text-ink'
             }`}
           >
@@ -73,7 +78,7 @@ export function LangToggle({ className = '', onDark = true }) {
               />
             )}
             {l.label}
-          </button>
+          </Link>
         )
       })}
     </div>

@@ -67,6 +67,8 @@ export default function Home() {
                 srcSet={srcSet(unsplash('1625047509248-ec889cbff17f', 900, 1100), [360, 540, 720, 900])}
                 sizes="(min-width: 1280px) 360px, (min-width: 1024px) 28vw, 60vw"
                 alt={t('home.about.imgAlt')}
+                width="900"
+                height="1100"
                 loading="lazy"
                 className="col-span-3 aspect-[4/5] w-full rounded-3xl object-cover shadow-2xl"
               />
@@ -75,6 +77,8 @@ export default function Home() {
                   src={unsplash('1663852408695-f57f4d75a536', 600, 600)}
                   srcSet={srcSet(unsplash('1663852408695-f57f4d75a536', 600, 600), [240, 400, 600])}
                   sizes="(min-width: 1280px) 240px, (min-width: 1024px) 18vw, 40vw"
+                  width="600"
+                  height="600"
                   alt=""
                   aria-hidden="true"
                   loading="lazy"
@@ -138,6 +142,8 @@ export default function Home() {
           src={unsplash('1657179724285-d347db4c73a7', 1600)}
           srcSet={srcSet(unsplash('1657179724285-d347db4c73a7', 1600), [640, 1024, 1600])}
           sizes="100vw"
+          width="1600"
+          height="900"
           alt=""
           aria-hidden="true"
           loading="lazy"
